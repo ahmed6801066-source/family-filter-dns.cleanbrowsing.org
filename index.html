@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050208"><title>فضيحة عزبة 3</title>
+<style>
+:root{--red:#e00022}*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#030308;color:#f4edf2;font-family:Tahoma,Arial,sans-serif}
+body{min-height:100vh;background-image:linear-gradient(180deg,#0007,#000d),url("background.jpg");background-position:center;background-size:cover;background-attachment:fixed}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse,transparent 20%,#000b 100%);z-index:0}
+main{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:28px 16px 40px}
+header{text-align:center;margin:10px 0 22px;animation:flicker 5s infinite}
+h1{font-size:clamp(30px,8vw,54px);margin:0;color:#f4e8ec;text-shadow:0 0 5px #fff,0 0 15px #f00028,0 0 34px #9d001a}
+.tagline{font-size:clamp(19px,5vw,28px);font-weight:900;color:#ff243e;margin-top:16px;text-shadow:0 0 8px #f00,0 0 22px #b00018}
+.sub{color:#c9b9c1;font-size:13px;margin-top:8px}
+.gate{width:min(94vw,470px);position:relative;margin:14px auto 0;padding:26px 22px 32px;background:linear-gradient(#18060b,#050308 55%,#21030a);border:2px solid #700c20;border-radius:48% 48% 35% 35% / 18% 18% 28% 28%;box-shadow:0 0 18px #d0002d88,inset 0 0 30px #000,0 18px 70px #000}
+.gate:before{content:"";position:absolute;inset:8px;border:1px solid #a3132b88;border-radius:inherit;pointer-events:none}
+.mouth-title{text-align:center;color:#ffb5c0;font-weight:900;font-size:20px;margin:2px 0 20px;text-shadow:0 0 12px #e00032}
+.teeth{display:flex;justify-content:space-around;gap:5px;margin:0 4px -3px;position:relative;z-index:2}
+.tooth{width:0;height:0;border-left:12px solid transparent;border-right:12px solid transparent;border-top:27px solid #e8dce0;filter:drop-shadow(0 2px 5px #e00022)}
+.bottom-teeth{transform:rotate(180deg);margin:-2px 4px 0}
+.password-wrap{background:linear-gradient(#080207,#17020a);padding:18px 12px;border-top:2px solid #a51631;border-bottom:2px solid #a51631;box-shadow:inset 0 0 24px #000}
+input,button{font:inherit;border-radius:8px}input{width:100%;padding:16px 13px;border:1px solid #a72a42;background:#050307;color:#fff;text-align:center;font-size:19px;letter-spacing:5px;outline:none;box-shadow:0 0 12px #90001c55}
+input:focus{border-color:#ff3a59;box-shadow:0 0 18px #e00035}input::placeholder{color:#927d85;letter-spacing:1px}
+button{display:block;width:100%;margin:18px auto 0;padding:14px;border:1px solid #f0445d;background:linear-gradient(#9d001c,#35000b);color:white;font-weight:900;font-size:18px;cursor:pointer;box-shadow:0 0 18px #d0003a88}
+#error{min-height:23px;text-align:center;color:#ff8a9a;margin-top:12px;font-size:14px}
+#gallery{width:min(100%,900px);display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:12px;margin-top:22px}
+.tile{background:#09050b;border:1px solid #7e1028;padding:7px}.tile img{width:100%;height:180px;object-fit:cover;display:block}.tile button{font-size:13px;padding:8px;margin-top:7px}
+.admin{width:min(94vw,650px);margin-top:20px;padding:16px;background:#09050bdc;border:1px solid #721027;border-radius:12px}
+.admin input{letter-spacing:normal;text-align:right;font-size:14px}
+.note{max-width:650px;text-align:center;color:#b8aab1;font-size:12px;line-height:1.8;margin-top:22px}
+#soundState{font-size:12px;color:#c9b9c1;margin-top:8px}
+@keyframes flicker{0%,94%,96%,98%,100%{opacity:1}95%,97%{opacity:.72}}
+@media(max-width:480px){main{padding-top:18px}.gate{padding:23px 16px 28px}.tooth{border-left-width:9px;border-right-width:9px;border-top-width:22px}}
+</style></head>
+<body>
+<audio id="ambience" autoplay loop preload="auto"><source src="horror-music.mp3" type="audio/mpeg"></audio>
+<main>
+<header><h1>فضيحة عزبة 3</h1><div class="tagline">⚠️ لو قلبك ضعيف متدخلش ⚠️</div><div class="sub">هناك أبواب لا يجب فتحها...</div><div id="soundState">محاولة تشغيل الموسيقى...</div></header>
+<section class="gate" id="gate">
+<div class="mouth-title">أدخل كلمة المرور... إن كنت تجرؤ</div>
+<div class="teeth" aria-hidden="true"><i class="tooth"></i><i class="tooth"></i><i class="tooth"></i><i class="tooth"></i><i class="tooth"></i><i class="tooth"></i><i class="tooth"></i></div>
+<div class="password-wrap"><input id="password" type="password" placeholder="اكتب كلمة المرور هنا" autocomplete="current-password"><button id="enter">ادخل إلى الظلام</button></div>
+<div class="teeth bottom-teeth" aria-hidden="true"><i class="tooth"></i><i class="tooth"></i><i class="tooth"></i><i class="tooth"></i><i class="tooth"></i><i class="tooth"></i><i class="tooth"></i></div><div id="error"></div>
+</section>
+<section id="content" hidden><div class="admin"><strong>إدارة معرض الصور</strong><input id="photos" type="file" accept="image/*" multiple><button id="clear">حذف الصور من هذا المتصفح</button><p class="note">الصور المختارة هنا تُحفظ في متصفحك فقط، ولا تُنشر للزوار. لنشر صور عامة أضف الملفات إلى مستودع الموقع بعد التأكد من حقك في نشرها وموافقة أصحابها.</p></div><div id="gallery"></div></section>
+<p class="note">لا تنشر صور أشخاص آخرين إلا بموافقتهم الصريحة، ولا تستخدم الموقع لنشر صور خاصة أو محرجة دون موافقة.</p>
+</main>
+<script>
+const PASSWORD="987654321",music=document.getElementById("ambience"),soundState=document.getElementById("soundState");
+music.volume=.8;
+function attemptAutoplay(){const result=music.play();if(result&&result.then){result.then(()=>soundState.textContent="الموسيقى تعمل").catch(()=>soundState.textContent="المتصفح قد يمنع التشغيل التلقائي حتى يتفاعل الزائر مع الصفحة");}}
+window.addEventListener("load",attemptAutoplay);document.addEventListener("visibilitychange",()=>{if(!document.hidden&&music.paused)attemptAutoplay();});
+const DB="azba3_gallery_public_demo";let db;
+function openDB(){return new Promise((resolve,reject)=>{const r=indexedDB.open(DB,1);r.onupgradeneeded=()=>r.result.createObjectStore("photos",{keyPath:"id",autoIncrement:true});r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);});}
+function getAll(){return new Promise((resolve,reject)=>{const r=db.transaction("photos").objectStore("photos").getAll();r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);});}
+async function render(){const g=document.getElementById("gallery");g.innerHTML="";for(const item of await getAll()){const tile=document.createElement("div");tile.className="tile";const img=document.createElement("img");img.src=URL.createObjectURL(item.blob);const del=document.createElement("button");del.textContent="حذف";del.onclick=()=>{const tx=db.transaction("photos","readwrite");tx.objectStore("photos").delete(item.id);tx.oncomplete=render;};tile.append(img,del);g.append(tile);}}
+async function login(){if(document.getElementById("password").value!==PASSWORD){document.getElementById("error").textContent="كلمة المرور غير صحيحة";return;}try{db=await openDB();document.getElementById("gate").hidden=true;document.getElementById("content").hidden=false;await render();}catch(e){document.getElementById("error").textContent="تعذر فتح مساحة التخزين";}}
+document.getElementById("enter").onclick=login;document.getElementById("password").addEventListener("keydown",e=>{if(e.key==="Enter")login();});
+document.getElementById("photos").onchange=async e=>{for(const file of e.target.files){if(!file.type.startsWith("image/"))continue;await new Promise((resolve,reject)=>{const tx=db.transaction("photos","readwrite");tx.objectStore("photos").add({blob:file});tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);});}e.target.value="";render();};
+document.getElementById("clear").onclick=()=>{if(confirm("حذف كل الصور المحفوظة في هذا المتصفح؟")){const tx=db.transaction("photos","readwrite");tx.objectStore("photos").clear();tx.oncomplete=render;}};
+</script></body></html>
